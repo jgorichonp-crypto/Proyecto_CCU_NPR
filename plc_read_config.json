@@ -1,0 +1,1077 @@
+[
+  {
+    "db": 101,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 102,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_2_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_2_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_2_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_2_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_2_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_2_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_2_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_2_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_2_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_2_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_2_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_2_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_2_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_2_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_2_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_2_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_2_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_2_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_2_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 103,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_2_eme_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_2_eme_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_2_eme_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_2_eme_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_2_eme_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_2_eme_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_2_eme_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_2_eme_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_2_eme_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_2_eme_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_2_eme_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_2_eme_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_2_eme_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_2_eme_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_2_eme_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_2_eme_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_2_eme_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_2_eme_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_2_eme_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 104,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_3_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_3_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_3_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_3_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_3_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_3_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_3_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_3_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_3_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_3_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_3_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_3_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_3_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_3_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_3_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_3_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_3_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_3_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_3_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 105,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_3_eme_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_3_eme_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_3_eme_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_3_eme_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_3_eme_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_3_eme_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_3_eme_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_3_eme_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_3_eme_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_3_eme_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_3_eme_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_3_eme_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_3_eme_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_3_eme_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_3_eme_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_3_eme_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_3_eme_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_3_eme_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_3_eme_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 106,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_6_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_6_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_6_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_6_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_6_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_6_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_6_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_6_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_6_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_6_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_6_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_6_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_6_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_6_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_6_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_6_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_6_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_6_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_6_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 108,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_8_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_8_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_8_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_8_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_8_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_8_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_8_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_8_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_8_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_8_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_8_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_8_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_8_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_8_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_8_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_8_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_8_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_8_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_8_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 109,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_calderas_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_calderas_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_calderas_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_calderas_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_calderas_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_calderas_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_calderas_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_calderas_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_calderas_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_calderas_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_calderas_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_calderas_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_calderas_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_calderas_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_calderas_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_calderas_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_calderas_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_calderas_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_calderas_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 111,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_5_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_5_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_5_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_5_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_5_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_5_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_5_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_5_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_5_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_5_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_5_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_5_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_5_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_5_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_5_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_5_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_5_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_5_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_5_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 112,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Pozo3_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Pozo3_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Pozo3_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Pozo3_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Pozo3_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Pozo3_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Pozo3_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Pozo3_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Pozo3_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Pozo3_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Pozo3_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Pozo3_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Pozo3_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Pozo3_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Pozo3_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Pozo3_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Pozo3_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Pozo3_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Pozo3_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 113,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Pozo4_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Pozo4_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Pozo4_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Pozo4_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Pozo4_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Pozo4_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Pozo4_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Pozo4_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Pozo4_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Pozo4_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Pozo4_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Pozo4_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Pozo4_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Pozo4_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Pozo4_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Pozo4_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Pozo4_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Pozo4_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Pozo4_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 114,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_aux_sum_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_aux_sum_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_aux_sum_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_aux_sum_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_aux_sum_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_aux_sum_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_aux_sum_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_aux_sum_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_aux_sum_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_aux_sum_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_aux_sum_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_aux_sum_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_aux_sum_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_aux_sum_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_aux_sum_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_aux_sum_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_aux_sum_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_aux_sum_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_aux_sum_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 116,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_7_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_7_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_7_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_7_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_7_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_7_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_7_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_7_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_7_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_7_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_7_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_7_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_7_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_7_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_7_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_7_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_7_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_7_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_7_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 115,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_aux_comp_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_aux_comp_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_aux_comp_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_aux_comp_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_aux_comp_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_aux_comp_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_aux_comp_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_aux_comp_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_aux_comp_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_aux_comp_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_aux_comp_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_aux_comp_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_aux_comp_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_aux_comp_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_aux_comp_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_aux_comp_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_aux_comp_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_aux_comp_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_aux_comp_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 229,
+    "start_byte": 0,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Flowmeters_Vapor_data_Flujo_m3/h_VA-010", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Flowmeters_Vapor_data_Masa_kg/h_VA-010", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "Flowmeters_Vapor_data_Tot_m3_VA-010", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "Flowmeters_Vapor_data_Flujo_m3/h_VA-011", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "Flowmeters_Vapor_data_Masa_kg/h_VA-011", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "Flowmeters_Vapor_data_Tot_m3_VA-011", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "Flowmeters_Vapor_data_Flujo_m3/h_VA-012", "data_type": "float"},
+      {"offset": 28, "length": 4, "name": "Flowmeters_Vapor_data_Masa_kg/h_VA-012", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "Flowmeters_Vapor_data_Tot_m3_VA-012", "data_type": "float"},
+      {"offset": 36, "length": 4, "name": "Flowmeters_Vapor_data_Flujo_m3/h_VA-310", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "Flowmeters_Vapor_data_Masa_kg/h_VA-310", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Flowmeters_Vapor_data_Tot_m3_VA-310", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 3,
+    "start_byte": 0,
+    "read_length": 52,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Flujometro_FLow1", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Flujometro_FLow2", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "Flujometro_FLow3", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "Flujometro_FLow4", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "Flujometro_FLow5", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "Flujometro_FLow6", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "Flujometro_FLow7", "data_type": "float"},
+      {"offset": 28, "length": 4, "name": "Flujometro_FLow8", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "Flujometro_FLow9", "data_type": "float"},
+      {"offset": 36, "length": 4, "name": "Flujometro_FLow10", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "Flujometro_FLow11", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Flujometro_FLow12", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "Flujometro_FLow13", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 117,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_aux_comp_1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_aux_comp_1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_aux_comp_1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_aux_comp_1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_aux_comp_1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_aux_comp_1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_aux_comp_1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_aux_comp_1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_aux_comp_1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_aux_comp_1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_aux_comp_1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_aux_comp_1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_aux_comp_1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_aux_comp_1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_aux_comp_1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_aux_comp_1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_aux_comp_1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_aux_comp_1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_aux_comp_1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 118,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_aux_sum_1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_aux_sum_1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_aux_sum_1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_aux_sum_1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_aux_sum_1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_aux_sum_1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_aux_sum_1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_aux_sum_1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_aux_sum_1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_aux_sum_1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_aux_sum_1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_aux_sum_1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_aux_sum_1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_aux_sum_1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_aux_sum_1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_aux_sum_1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_aux_sum_1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_aux_sum_1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_aux_sum_1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 120,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_2.1.5_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_2.1.5_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_2.1.5_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_2.1.5_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_2.1.5_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_2.1.5_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_2.1.5_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_2.1.5_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_2.1.5_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_2.1.5_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_2.1.5_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_2.1.5_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_2.1.5_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_2.1.5_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_2.1.5_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_2.1.5_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_2.1.5_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_2.1.5_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_2.1.5_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 121,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Linea4_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Linea4_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Linea4_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Linea4_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Linea4_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Linea4_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Linea4_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Linea4_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Linea4_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Linea4_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Linea4_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Linea4_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Linea4_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Linea4_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Linea4_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Linea4_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Linea4_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Linea4_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Linea4_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 122,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Linea5_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Linea5_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Linea5_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Linea5_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Linea5_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Linea5_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Linea5_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Linea5_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Linea5_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Linea5_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Linea5_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Linea5_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Linea5_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Linea5_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Linea5_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Linea5_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Linea5_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Linea5_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Linea5_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 123,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Linea6_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Linea6_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Linea6_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Linea6_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Linea6_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Linea6_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Linea6_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Linea6_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Linea6_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Linea6_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Linea6_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Linea6_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Linea6_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Linea6_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Linea6_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Linea6_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Linea6_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Linea6_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Linea6_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 124,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_1.1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_1.1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_1.1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_1.1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_1.1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_1.1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_1.1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_1.1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_1.1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_1.1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_1.1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_1.1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_1.1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_1.1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_1.1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_1.1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_1.1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_1.1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_1.1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 125,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_2.1.1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_2.1.1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_2.1.1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_2.1.1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_2.1.1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_2.1.1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_2.1.1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_2.1.1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_2.1.1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_2.1.1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_2.1.1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_2.1.1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_2.1.1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_2.1.1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_2.1.1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_2.1.1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_2.1.1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_2.1.1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_2.1.1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 126,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Linea3_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Linea3_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Linea3_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Linea3_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Linea3_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Linea3_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Linea3_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Linea3_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Linea3_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Linea3_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Linea3_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Linea3_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Linea3_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Linea3_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Linea3_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Linea3_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Linea3_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Linea3_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Linea3_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 127,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_2.1_Procesos_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_2.1_Procesos_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_2.1_Procesos_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_2.1_Procesos_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_2.1_Procesos_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_2.1_Procesos_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_2.1_Procesos_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_2.1_Procesos_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_2.1_Procesos_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_2.1_Procesos_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_2.1_Procesos_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_2.1_Procesos_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_2.1_Procesos_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_2.1_Procesos_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_2.1_Procesos_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_2.1_Procesos_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_2.1_Procesos_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_2.1_Procesos_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_2.1_Procesos_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 128,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Transfo_4_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Transfo_4_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Transfo_4_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Transfo_4_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Transfo_4_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Transfo_4_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Transfo_4_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Transfo_4_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Transfo_4_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Transfo_4_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Transfo_4_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Transfo_4_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Transfo_4_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Transfo_4_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Transfo_4_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Transfo_4_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Transfo_4_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Transfo_4_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Transfo_4_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 129,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_2.1.4_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_2.1.4_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_2.1.4_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_2.1.4_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_2.1.4_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_2.1.4_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_2.1.4_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_2.1.4_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_2.1.4_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_2.1.4_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_2.1.4_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_2.1.4_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_2.1.4_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_2.1.4_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_2.1.4_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_2.1.4_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_2.1.4_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_2.1.4_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_2.1.4_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 130,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Ecodry_x_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Ecodry_x_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Ecodry_x_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Ecodry_x_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Ecodry_x_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Ecodry_x_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Ecodry_x_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Ecodry_x_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Ecodry_x_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Ecodry_x_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Ecodry_x_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Ecodry_x_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Ecodry_x_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Ecodry_x_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Ecodry_x_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Ecodry_x_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Ecodry_x_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Ecodry_x_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Ecodry_x_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 131,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Ecodry_Y_Linea5_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Ecodry_Y_Linea5_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Ecodry_Y_Linea5_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Ecodry_Y_Linea5_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Ecodry_Y_Linea5_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Ecodry_Y_Linea5_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Ecodry_Y_Linea5_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Ecodry_Y_Linea5_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Ecodry_Y_Linea5_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Ecodry_Y_Linea5_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Ecodry_Y_Linea5_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Ecodry_Y_Linea5_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Ecodry_Y_Linea5_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Ecodry_Y_Linea5_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Ecodry_Y_Linea5_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Ecodry_Y_Linea5_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Ecodry_Y_Linea5_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Ecodry_Y_Linea5_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Ecodry_Y_Linea5_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 132,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_Ecodry_Z_linea4_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_Ecodry_Z_linea4_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_Ecodry_Z_linea4_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_Ecodry_Z_linea4_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_Ecodry_Z_linea4_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_Ecodry_Z_linea4_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_Ecodry_Z_linea4_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_Ecodry_Z_linea4_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_Ecodry_Z_linea4_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_Ecodry_Z_linea4_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_Ecodry_Z_linea4_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_Ecodry_Z_linea4_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_Ecodry_Z_linea4_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_Ecodry_Z_linea4_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_Ecodry_Z_linea4_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_Ecodry_Z_linea4_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_Ecodry_Z_linea4_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_Ecodry_Z_linea4_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_Ecodry_Z_linea4_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 133,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA7.1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA7.1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA7.1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA7.1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA7.1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA7.1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA7.1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA7.1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA7.1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA7.1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA7.1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA7.1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA7.1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA7.1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA7.1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA7.1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA7.1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA7.1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA7.1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 134,
+    "start_byte": 258,
+    "read_length": 88,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "me_TA_7.1_3ph_Average_Volt_L_N", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "me_TA_7.1_3ph_Average_Corriente_L", "data_type": "float"},
+      {"offset": 8, "length": 4, "name": "me_TA_7.1_Total Active Power Kw", "data_type": "float"},
+      {"offset": 12, "length": 4, "name": "me_TA_7.1_Total Apparent Power Kva", "data_type": "float"},
+      {"offset": 16, "length": 4, "name": "me_TA_7.1_Total React Power Kvar", "data_type": "float"},
+      {"offset": 20, "length": 4, "name": "me_TA_7.1_Total Power Factor", "data_type": "float"},
+      {"offset": 24, "length": 4, "name": "me_TA_7.1_Active Energy w-h", "data_type": "float"},
+      {"offset": 32, "length": 4, "name": "me_TA_7.1_Apparent Energy va-h", "data_type": "float"},
+      {"offset": 40, "length": 4, "name": "me_TA_7.1_Reactive Energy var-h", "data_type": "float"},
+      {"offset": 48, "length": 4, "name": "me_TA_7.1_Active Energy kw-h", "data_type": "float"},
+      {"offset": 52, "length": 4, "name": "me_TA_7.1_Apparent Energy kva-h", "data_type": "float"},
+      {"offset": 56, "length": 4, "name": "me_TA_7.1_Reactive Energy Kvar-h", "data_type": "float"},
+      {"offset": 60, "length": 4, "name": "me_TA_7.1_Line Frequency hz", "data_type": "float"},
+      {"offset": 64, "length": 4, "name": "me_TA_7.1_Voltage L1-N volts", "data_type": "float"},
+      {"offset": 68, "length": 4, "name": "me_TA_7.1_Voltage L2-N volts", "data_type": "float"},
+      {"offset": 72, "length": 4, "name": "me_TA_7.1_Voltage L3-N volts", "data_type": "float"},
+      {"offset": 76, "length": 4, "name": "me_TA_7.1_Current L1 Amp", "data_type": "float"},
+      {"offset": 80, "length": 4, "name": "me_TA_7.1_Current L2 Amp", "data_type": "float"},
+      {"offset": 84, "length": 4, "name": "me_TA_7.1_Current L3 Amp", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 101,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T1_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T1_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T1_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 102,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T2_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T2_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T2_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 104,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T3_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T3_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T3_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 128,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T4_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T4_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T4_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 111,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T5_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T5_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T5_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 106,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T6_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T6_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T6_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 116,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T7_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T7_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T7_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 108,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T8_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T8_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T8_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 103,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T2eme_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T2eme_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T2eme_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 105,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "T3eme_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "T3eme_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "T3eme_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 109,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Calderas_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Calderas_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Calderas_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 112,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Pozo3_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Pozo3_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Pozo3_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 113,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Pozo4_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Pozo4_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Pozo4_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 127,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Procesos_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Procesos_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Procesos_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 114,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Pta_ta3_3_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Pta_ta3_3_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Pta_ta3_3_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 118,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Pta_ta8_3_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Pta_ta8_3_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Pta_ta8_3_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 134,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Linea3_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Linea3_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Linea3_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 121,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Linea4_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Linea4_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Linea4_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 122,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Linea5_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Linea5_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Linea5_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 123,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Linea6_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Linea6_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Linea6_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 124,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "ta1_1_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "ta1_1_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "ta1_1_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 115,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Comp_ta3_4_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Comp_ta3_4_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Comp_ta3_4_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  },
+  {
+    "db": 117,
+    "start_byte": 262,
+    "read_length": 48,
+    "variables": [
+      {"offset": 0, "length": 4, "name": "Comp_ta6_4_Corriente_avg_amp", "data_type": "float"},
+      {"offset": 4, "length": 4, "name": "Comp_ta6_4_Potencia_Activa_w", "data_type": "float"},
+      {"offset": 44, "length": 4, "name": "Comp_ta6_4_Energia_Activa_kwh", "data_type": "float"}
+    ]
+  }
+]

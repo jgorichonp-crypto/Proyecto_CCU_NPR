@@ -1,0 +1,20 @@
+# Usa una imagen base de Python ligera.
+FROM python:3.9-slim
+
+# Define el directorio de trabajo dentro del contenedor.
+WORKDIR /app
+
+# Copia la carpeta 'dependencies' completa a tu contenedor.
+# Esta carpeta debe contener todos los archivos .whl correctos.
+COPY ./dependencies /app/dependencies
+# Instala todas las dependencias desde los archivos locales.
+# Usa --no-index para evitar la conexión a internet.
+# Usa --find-links para buscar en el directorio de dependencias.
+RUN pip install --no-index --find-links /app/dependencies/ -r /app/dependencies/requirements-ip.txt
+
+# Copia el script principal de tu aplicación.
+COPY ip_to_kafka_opcua_on.py .
+COPY opcua_servers_config.json . 
+
+# Define el comando que se ejecutará al iniciar el contenedor.
+CMD ["python", "ip_to_kafka_opcua_on.py"]

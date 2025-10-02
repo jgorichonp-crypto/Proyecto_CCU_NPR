@@ -1,0 +1,57 @@
+[
+   {
+      "ip":"10.28.85.143",
+      "nodes":[
+         {
+            "name":"BotellasTotales",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Bottles.0"
+         },
+         {
+            "name":"BotellasRechazadas",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Rej.0"
+         },
+         {
+            "name": "Caudal_175",
+            "nodeid": "ns=5;s=Modulfill_MMA.Modulfill_MMA1.Flow_FIT.175.ActualValue"
+         },
+         {
+            "name": "Caudal_700",
+            "nodeid": "ns=5;s=Modulfill_MMA.Modulfill_MMA1.Flow_lpmin_FIT.700.ActualValue"
+         }
+      ]
+   },
+   {
+      "ip":"10.30.244.16",
+      "nodes":[
+         {
+            "name":"BotellasTotales",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Bottles.0"
+         },
+         {
+            "name":"BotellasRechazadas",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Rej.0"
+         },
+         {
+            "name": "Caudal_175",
+            "nodeid": "ns=5;s=Modulfill_MMA.Modulfill_MMA1.Flow_lpmin_FIT.175.ActualValue"
+         },
+         {
+            "name": "Caudal_700",
+            "nodeid": "ns=5;s=Modulfill_MMA.Modulfill_MMA1.Flow_lpmin_FIT.700.ActualValue"
+         }
+      ]
+   },
+   {
+      "ip":"10.30.117.69",
+      "nodes":[
+         {
+            "name":"BotellasTotales",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Bottles.0"
+         },
+         {
+            "name":"BotellasRechazadas",
+            "nodeid":"ns=5;s=Modulfill_MMA.Modulfill_MMA1.WS_Tot_Rej.0"
+         }
+      ]
+   }
+]

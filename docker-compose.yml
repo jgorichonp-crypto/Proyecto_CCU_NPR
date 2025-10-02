@@ -1,0 +1,175 @@
+version: '3.8'
+
+services:
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.0.1
+    container_name: zookeeper
+    ports:
+      - "2181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_DATA_DIR: /var/lib/zookeeper/data 
+    volumes:
+      - zookeeper-data:/var/lib/zookeeper/data # <--- Nuevo volumen para Zookeeper
+    restart: always
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+
+  kafka:
+    image: confluentinc/cp-kafka:7.0.1
+    hostname: kafka
+    container_name: kafka
+    ports:
+      - "9092:9092"
+    depends_on:
+      - zookeeper
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: 'zookeeper:2181'
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:29092,PLAINTEXT_HOST://localhost:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    restart: always
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+
+  postgres:
+    image: timescale/timescaledb:latest-pg13
+    container_name: postgres
+    shm_size: '4gb'
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: npr
+      POSTGRES_PASSWORD: superadmin
+      POSTGRES_DB: plc_data_db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgresql.conf:/var/lib/postgresql/data/postgresql.conf
+    #command: postgres -c shared_preload_libraries=timescaledb -c 'work_mem=1GB' -c 'max_worker_processes=8' -c 'max_parallel_workers=4' -c 'max_parallel_workers_per_gather=4' -c 'max_locks_per_transaction=512'
+    restart: always
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "50m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "5"   # Máximo de 3 archivos de log rotados
+    deploy: # <--- ¡Añade esto aquí!
+      resources:
+        limits:
+          cpus: '2.0' # <--- Asigna 2 núcleos de CPU (ajusta según tu VM)
+          memory: 10GB # <--- Límite de memoria para el contenedor (ej. 4GB)
+
+
+  plc_to_kafka_app:
+    build:
+      context: .
+      dockerfile: Dockerfile-plc
+    container_name: plc_to_kafka_app
+    depends_on:
+      - kafka
+    command: sh -c "sleep 10 && python plc_to_kafka_snap7_on.py"
+    restart: always
+    environment:
+      PLC_IP: "192.168.234.232"
+      KAFKA_BROKER: "kafka:29092"
+      KAFKA_TOPIC: "plc_data"
+      MENSAJE: "plc-1"
+      PLC_RACK: 0
+      PLC_SLOT: 1
+      PLC_CONFIG_FILE: "/app/plc_read_config.json"
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+        
+  ip_to_kafka_app:
+    build:
+      context: .
+      dockerfile: Dockerfile-ip
+    container_name: ip_to_kafka_app
+    depends_on:
+      - kafka
+    command: sh -c "sleep 10 && python ip_to_kafka_opcua_on.py"
+    restart: always
+    environment:
+      KAFKA_BROKER: "kafka:29092"
+      KAFKA_TOPIC: "ip_data"
+      OPCUA_SERVERS_CONFIG: "/app/opcua_servers_config.json"
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+
+  kafka_to_postgres_app:
+    build:
+      context: .
+      dockerfile: Dockerfile-ingestion
+    container_name: kafka_to_postgres_app
+    depends_on:
+      - kafka
+      - postgres
+    command: sh -c "sleep 20 && python kafka_to_postgres.py"
+    environment:
+      KAFKA_BROKER: "kafka:29092"
+      KAFKA_TOPIC: "plc_data"
+      POSTGRES_HOST: "postgres"
+      POSTGRES_DB: "plc_data_db"
+      POSTGRES_USER: "npr"
+      POSTGRES_PASSWORD: "superadmin"
+      DB_TABLE: "electricidad_planta_npr"
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+    restart: always
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+        
+
+  ip_kafka_to_postgres_app:
+    build:
+      context: .
+      dockerfile: Dockerfile-ingestion
+    container_name: ip_kafka_to_postgres_app
+    depends_on:
+      - kafka
+      - postgres
+    command: sh -c "sleep 20 && python kafka_to_postgres.py"
+    environment:
+      KAFKA_BROKER: "kafka:29092"
+      KAFKA_TOPIC: "ip_data"
+      POSTGRES_HOST: "postgres"
+      POSTGRES_DB: "plc_data_db"
+      POSTGRES_USER: "npr"
+      POSTGRES_PASSWORD: "superadmin"
+      DB_TABLE: "produccion_planta_npr"
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+    restart: always
+    logging: # Configuración de logging para Zookeeper
+      driver: "json-file"
+      options:
+        max-size: "10m" # Tamaño máximo de 10 MB por archivo de log
+        max-file: "3"   # Máximo de 3 archivos de log rotados
+
+volumes:
+  zookeeper-data:
+  kafka-data:
+  postgres-data:
